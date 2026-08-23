@@ -1,1 +1,1 @@
-[1] S. Jing, Y. Huang, H.-F. Huo, An Improved Inverse Method for Estimating Disease Transmission Rates in Low-Prevalence Epidemics (2025). arXiv:2512.13759
+[1] Shuanglin Jing, Yuting Huang, Hai-Feng Huo*. An Improved Inverse Method for Estimating Disease Transmission Rates in Epidemics with Low-Incidence Data, Journal of the Royal Society Interface, 2026, 23(241): 20260044.
